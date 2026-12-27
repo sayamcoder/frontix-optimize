@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "frontix_optimize",
+  "version": "${version}",
+  "name": "Frontix Optimize",
+  "description": "Lightweight client-side optimization mod built in Kotlin for smoother gameplay and faster startup on low-end PCs.",
+  "authors": ["Frontix"],
+  "license": "MIT",
+  "icon": "assets/frontix_optimize/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      {
+        "adapter": "kotlin",
+        "value": "com.frontix.optimize.FrontixOptimize"
+      }
+    ]
+  },
+  "mixins": [
+    "frontix_optimize.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=21",
+    "fabric-api": "*",
+    "fabric-language-kotlin": ">=${fabric_kotlin_version}"
+  }
+}
